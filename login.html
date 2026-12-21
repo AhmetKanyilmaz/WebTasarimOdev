@@ -35,20 +35,26 @@
                 <p>Seyyah-ı Diyar'a hoş geldiniz!</p>
             </div>
 
-            <form class="login-form" id="loginForm">
+            <div class="demo-notice" role="note">
+                <strong>Demo Modu:</strong> Bu ekran yalnızca arayüz ve form doğrulama demosu sunar; gerçek kimlik doğrulama yapılmaz.
+            </div>
+
+            <form class="login-form" id="loginForm" novalidate>
                 <div class="form-group">
                     <label for="email">E-posta</label>
-                    <input type="email" id="email" name="email" required>
-                    <div class="error-message" id="emailError">Geçerli bir e-posta adresi giriniz.</div>
+                    <input type="email" id="email" name="email" required autocomplete="email">
+                    <div class="error-message" id="emailError" role="alert">Geçerli bir e-posta adresi giriniz.</div>
                 </div>
 
                 <div class="form-group">
                     <label for="password">Şifre</label>
-                    <input type="password" id="password" name="password" required>
-                    <div class="error-message" id="passwordError">Şifreniz en az 6 karakter olmalıdır.</div>
+                    <input type="password" id="password" name="password" required minlength="6" autocomplete="current-password">
+                    <div class="error-message" id="passwordError" role="alert">Şifreniz en az 6 karakter olmalıdır.</div>
                 </div>
 
-                <button type="submit" class="login-button">Giriş Yap</button>
+                <div id="loginFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+
+                <button type="submit" class="login-button">Giriş Yap (Demo)</button>
             </form>
 
             <div class="login-footer">
@@ -62,38 +68,6 @@
         <p>&copy; 2025 Seyyah-ı Diyar. Tüm hakları saklıdır.</p>
     </footer>
 
-    <script>
-        document.getElementById('loginForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const email = document.getElementById('email').value;
-            const password = document.getElementById('password').value;
-            const emailError = document.getElementById('emailError');
-            const passwordError = document.getElementById('passwordError');
-            
-            // Form doğrulama
-            let isValid = true;
-            
-            if (!email.includes('@')) {
-                emailError.style.display = 'block';
-                isValid = false;
-            } else {
-                emailError.style.display = 'none';
-            }
-            
-            if (password.length < 6) {
-                passwordError.style.display = 'block';
-                isValid = false;
-            } else {
-                passwordError.style.display = 'none';
-            }
-            
-            if (isValid) {
-                // Burada giriş işlemleri yapılacak
-                alert('Giriş başarılı!');
-                window.location.href = 'index.html';
-            }
-        });
-    </script>
+    <script src="myscript.js"></script>
 </body>
 </html> 

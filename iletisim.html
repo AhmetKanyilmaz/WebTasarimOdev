@@ -2,6 +2,7 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>İletişim - Seyyah-ı Diyar</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -28,7 +29,7 @@
 <main class="register-container">
     <h2>Bizimle İletişime Geçin</h2>
     <p>Her türlü soru, öneri ve iş birliği için aşağıdaki formu doldurabilirsiniz.</p>
-    <form class="register-form">
+    <form id="iletisimFormu" class="register-form">
         <div class="form-group">
             <label for="name">Adınız</label>
             <input type="text" id="name" required>
@@ -41,12 +42,14 @@
             <label for="message">Mesajınız</label>
             <textarea id="message" rows="5" required></textarea>
         </div>
+        <div id="contactFeedback" class="form-feedback" role="status" aria-live="polite"></div>
         <button type="submit">Gönder</button>
     </form>
 </main>
 
 <footer>
-    <p>&copy; 2025 Seyyah-ı Diyar</p>
+    <p>&copy; 2025 Seyyah-ı Diyar. Tüm hakları saklıdır.</p>
 </footer>
+<script src="myscript.js"></script>
 </body>
 </html>

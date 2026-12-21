@@ -50,6 +50,8 @@
                 <label for="date">Tarih:</label>
                 <input type="date" id="date" required>
             </div>
+
+            <div id="forumFeedback" class="form-feedback" role="status" aria-live="polite"></div>
     
             <button type="submit">Gönder</button>
         </form>
@@ -59,25 +61,7 @@
         <p>&copy; 2025 Seyyah-ı Diyar. Tüm hakları saklıdır.</p>
     </footer>
     
-    <script>
-        document.getElementById("yorumFormu").addEventListener("submit", function(e) {
-            e.preventDefault();
-    
-            const yorum = {
-                name: document.getElementById("name").value,
-                location: document.getElementById("location").value,
-                experience: document.getElementById("experience").value,
-                date: document.getElementById("date").value
-            };
-    
-            let yorumlar = JSON.parse(localStorage.getItem("gezginYorumlari")) || [];
-            yorumlar.push(yorum);
-            localStorage.setItem("gezginYorumlari", JSON.stringify(yorumlar));
-    
-            alert("Yorumunuz başarıyla kaydedildi!");
-            this.reset();
-        });
-    </script>
+    <script src="myscript.js"></script>
     
     </body>
     </html>
