@@ -27,13 +27,13 @@
     <main>
         <div id="oyunAlani">
             <h2>Adam Asmaca: Şehirleri ve Yerleri Tahmin Et!</h2>
-            <div id="kalanHakAlani">Kalan Hak: ...</div>
-            <div id="yanlisHarflerAlani">Yanlış Harfler: </div>
-            <div id="kelimeAlani">Yükleniyor...</div>
-            <div id="mesajAlani"></div>
-            <div id="klavye">
+            <div id="kalanHakAlani" aria-live="polite">Kalan Hak: ...</div>
+            <div id="yanlisHarflerAlani" aria-live="polite">Yanlış Harfler: </div>
+            <div id="kelimeAlani" aria-live="polite">Yükleniyor...</div>
+            <div id="mesajAlani" role="status" aria-live="polite"></div>
+            <div id="klavye" role="group" aria-label="Harf Klavyesi">
                 </div>
-            <button id="yenidenBaslat">Yeniden Başlat</button>
+            <button id="yenidenBaslat" type="button">Yeniden Başlat</button>
         </div>
     </main>
 

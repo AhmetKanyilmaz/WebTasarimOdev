@@ -5,59 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kaydedilmiş Gezi Planlarım - Seyyah-ı Diyar</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        .table-container {
-            overflow-x: auto; /* Küçük ekranlarda tablo kaydırılabilir olsun */
-            margin: 2rem auto;
-            padding: 0 1rem; /* Sayfanın kenarlarına yapışmasın */
-            max-width: 1100px; /* Tablo genişliğini sınırlar */
-        }
-        #planlarTablosu {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 1rem;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-        #planlarTablosu th, #planlarTablosu td {
-            border: 1px solid #ddd;
-            padding: 0.8rem 1rem; /* Hücre içi boşluk */
-            text-align: left;
-            font-size: 0.9rem; 
-            vertical-align: top; /* Uzun içeriklerde hizalama */
-        }
-        #planlarTablosu th {
-            background-color: #34495e; 
-            color: white;
-            font-weight: bold;
-        }
-        #planlarTablosu tbody tr:nth-child(even) {
-            background-color: #f9f9f9;
-        }
-        #planlarTablosu tbody tr:hover {
-            background-color: #f1f1f1;
-        }
-        #planYokMesaji { /* Plan yoksa gösterilecek mesaj */
-            text-align: center;
-            font-size: 1.1rem;
-            color: #555;
-            margin-top: 2rem;
-            padding: 1rem;
-            background-color: #f9f9f9;
-            border-radius: 4px;
-        }
-        .plan-sil-btn { /* Silme butonu stili */
-            background-color: #e74c3c;
-            color: white;
-            border: none;
-            padding: 0.4rem 0.8rem;
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 0.85rem;
-        }
-        .plan-sil-btn:hover {
-            background-color: #c0392b;
-        }
-    </style>
 </head>
 <body>
     <header>
